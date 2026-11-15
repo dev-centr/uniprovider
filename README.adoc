@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -35,6 +36,15 @@ Reference implementation of the **Open Provider Registry (OPR)** — one open re
 link:https://docs.devcentr.org/tools/uniprovider/[Explore the docs »] ·
 link:spec/opr.md[OPR spec]
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 
