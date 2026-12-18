@@ -81,7 +81,7 @@ dub build --config=application
 
 === Changelog
 
-See link:CHANGELOG.adoc[CHANGELOG.adoc] (hub: https://docs.devcentr.org/tools/uniprovider/changelog.html when published).
+See the published changelog at https://docs.devcentr.org/tools/uniprovider/changelog/ (source: link:docs/modules/uniprovider/pages/changelog.adoc[changelog.adoc]).
 
 == License
 
