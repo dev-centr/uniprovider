@@ -1,5 +1,6 @@
 = UniProvider
 :description: Reference implementation of the Open Provider Registry (OPR) for online and offline model runners.
+:page-aliases: home::tools/uniprovider.adoc
 
 **UniProvider** is Dev-Centr’s reference implementation of the **Open Provider Registry (OPR)** — an open protocol so model runners register once and every editor, agent harness, or aggregator can find them.
 
@@ -16,6 +17,10 @@ They should speak **OPR**, not invent a second registration format that offline 
 
 == Related
 
+* Repo: link:https://github.com/dev-centr/uniprovider[dev-centr/uniprovider]
+* Spec: link:https://github.com/dev-centr/uniprovider/blob/main/spec/opr.md[OPR draft]
+* Encyclopedia: xref:general-knowledge::explanation/infrastructure/uniprovider.adoc[UniProvider / OPR]
+* Catalog: link:https://devcentr.org/ideas/uniprovider[Apps / UniProvider]
 * Mixr routes jobs; OPR discovers endpoints — xref:tools:agent-rules:mixr-routing-and-cost.adoc[Mixr routing and cost]
 * Inference layer vocabulary — xref:general-knowledge::explanation/infrastructure/agent-control-planes.adoc[Agent control planes]
 * Markdown editors that need local AI — xref:general-knowledge::explanation/documentation/markdown-editors-on-disk.adoc[Markdown editors on local disk]
