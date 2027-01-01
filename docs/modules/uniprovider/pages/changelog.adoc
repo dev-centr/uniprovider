@@ -2,6 +2,13 @@
 :changelog-scope: component
 :toclevels: 3
 
+== 2027-01-01
+
+=== File-manager launch notice
+
+* Starting `uniprovider` from a file manager shows a notice window with the command output.
+* `serve` keeps running after the notice is closed.
+
 == 2026-11-15
 
 === README contents list

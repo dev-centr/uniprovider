@@ -5,7 +5,20 @@ import uniprovider;
 import std.stdio : writeln, writefln;
 import std.conv : to;
 
+import dui.cli_launch : CliLaunchSpec;
+import dui.window.cli_launch_window : runCliWithLaunchWindow, runServiceWithLaunchWindow;
+import tgc.gcobj;
+
 int main(string[] args)
+{
+    CliLaunchSpec spec;
+    spec.toolName = "UniProvider";
+    if (args.length >= 2 && (args[1] == "serve" || args[1] == "aggregator"))
+        return runServiceWithLaunchWindow(spec, () => runUniproviderCli(args));
+    return runCliWithLaunchWindow(spec, () => runUniproviderCli(args));
+}
+
+int runUniproviderCli(string[] args)
 {
     if (args.length < 2)
     {
